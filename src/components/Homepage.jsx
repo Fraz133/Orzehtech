@@ -111,13 +111,6 @@ function Homepage() {
         <div className="container relative z-10">
           <div className="max-w-[850px] mx-auto text-center flex flex-col items-center">
             
-            {/* Eyebrow tag */}
-            <div className="hero-eyebrow animate-on-scroll border border-brand-orange/30 bg-brand-orange/10 px-4 py-1.5 rounded-full mb-8 inline-flex items-center gap-2">
-              <span className="eyebrow-dot w-2 h-2 rounded-full bg-brand-orange shadow-[0_0_8px_rgba(249,115,22,0.8)] animate-pulse" />
-              <span className="text-xs font-bold text-slate-300 uppercase tracking-widest">
-                Secure AI-Enabling Digital Transformation
-              </span>
-            </div>
 
             {/* Title */}
             <h1 className="text-4xl sm:text-5xl lg:text-7xl font-extrabold text-white leading-[1.1] mb-6 font-sora tracking-tight animate-on-scroll" data-delay="100">
@@ -206,7 +199,6 @@ function Homepage() {
         <div className="container relative z-10">
           
           <div className="section-header-center max-w-[800px] mx-auto text-center mb-16 animate-on-scroll">
-            <span className="section-eyebrow-pill">Why Orzeh</span>
             <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-slate-900 font-sora leading-tight">
               Why You Get a Return, <br className="hidden sm:block" />
               <span className="gradient-text-orange">Not Just More Software</span>
@@ -361,7 +353,6 @@ function Homepage() {
         <div className="container relative z-10">
           
           <div className="section-header-center max-w-[800px] mx-auto text-center mb-16 animate-on-scroll">
-            <span className="section-eyebrow-pill">What You Actually Get</span>
             <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-slate-900 font-sora leading-tight mb-4">
               Strip Away the Technology, <br />
               <span className="bg-gradient-to-r from-brand-orange to-brand-gold bg-clip-text text-transparent">
@@ -508,7 +499,6 @@ function Homepage() {
         <div className="container relative z-10">
           
           <div className="section-header-center max-w-[800px] mx-auto text-center mb-10 animate-on-scroll">
-            <span className="section-eyebrow-pill">Any Size, Same Advantage</span>
             <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-slate-900 font-sora leading-tight mb-4">
               Scale Your Advantage, <br />
               <span className="gradient-text-orange">Wherever You Are</span>
@@ -572,9 +562,6 @@ function Homepage() {
             <div className="bg-[#0b1120] rounded-2xl p-8 border border-slate-800 shadow-md mt-10 flex flex-col md:flex-row items-center justify-between text-white relative overflow-hidden animate-on-scroll">
               <div className="absolute top-0 right-0 w-32 h-32 bg-brand-blue/5 rounded-full blur-2xl" />
               <div className="mb-6 md:mb-0 md:mr-8 relative z-10 max-w-[600px]">
-                <span className="text-[10px] uppercase font-extrabold tracking-widest text-brand-orange bg-brand-orange/10 px-3 py-1 rounded-full block w-fit mb-3">
-                  {audienceProofData[toggleTab].heading} Accent
-                </span>
                 <h4 className="font-sora font-bold text-lg mb-2">{audienceProofData[toggleTab].tagline}</h4>
                 <p className="text-xs text-slate-400 leading-relaxed font-medium">
                   We deploy production-grade code bases and secure infrastructure customized for your scope of work. Scale on demand without the standard friction of disjointed tools.
@@ -596,7 +583,6 @@ function Homepage() {
         <div className="container relative z-10">
           
           <div className="section-header-center max-w-[800px] mx-auto text-center mb-16 animate-on-scroll">
-            <span className="section-eyebrow-pill">Real Production Results</span>
             <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-slate-900 font-sora leading-tight mb-4">
               Built by Engineers Who <br />
               <span className="gradient-text-orange">Ship Production Systems</span>

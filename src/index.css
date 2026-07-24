@@ -276,8 +276,8 @@
 }
 
 /* Focus */
-a:focus,
-button:focus,
+a:focus-visible,
+button:focus-visible,
 input:focus,
 select:focus,
 textarea:focus {
@@ -3200,7 +3200,7 @@ textarea:focus {
   font-family: 'Sora', sans-serif;
   font-size: 76px;
   font-weight: 900;
-  color: rgba(249, 115, 22, 0.04);
+  color: rgba(249, 115, 22, 0.15);
   position: absolute;
   top: -12px;
   right: 16px;
@@ -3210,7 +3210,7 @@ textarea:focus {
 }
 
 .process-step-card:hover .process-step-number {
-  color: rgba(249, 115, 22, 0.12);
+  color: rgba(249, 115, 22, 0.25);
   transform: scale(1.06) translateY(4px);
 }
 

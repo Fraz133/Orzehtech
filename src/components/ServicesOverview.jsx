@@ -151,10 +151,7 @@ function ServicesOverview() {
 
             {/* Left text column */}
             <div className="lg:col-span-7 text-left space-y-6">
-              <div className="hero-eyebrow animate-on-scroll animate-zoom-in">
-                <span className="eyebrow-dot" />
-                <span>Orzeh Capabilities</span>
-              </div>
+
 
               <h1 className="hero-title animate-on-scroll" data-delay="100" style={{ fontSize: 'clamp(32px, 5vw, 54px)' }}>
                 AI, Data, Security, and ERP Systems
@@ -189,7 +186,7 @@ function ServicesOverview() {
 
               {/* Trust Badge Line */}
               <div className="pt-8 border-t border-slate-200/50 animate-on-scroll animate-from-left" data-delay="400">
-                <span className="block text-[11px] font-bold text-slate-400 uppercase tracking-widest mb-4">Core Systems</span>
+
                 <div className="flex flex-wrap gap-3">
                   <span className="trust-badge-item">
                     <span className="w-1.5 h-1.5 rounded-full bg-brand-orange" />
@@ -330,7 +327,7 @@ function ServicesOverview() {
             </div>
 
             <div className="space-y-4">
-              <span className="block text-xs font-bold text-slate-400 uppercase tracking-widest">Core Architecture Requirements</span>
+
               <div className="pillar-badge-grid">
                 {['Secure', 'Reliable', 'Connected', 'Automated', 'AI-Ready', 'Built for Production'].map((pillar, i) => (
                   <span key={i} className="pillar-badge-item">
@@ -398,7 +395,7 @@ function ServicesOverview() {
         <div className="max-w-[1200px] mx-auto">
 
           <div className="mb-16 max-w-[800px] text-left">
-            <span className="text-brand-orange font-mono font-bold tracking-widest text-[13px] uppercase block mb-3">Service Areas</span>
+
             <h2 className="font-sora font-black text-3xl md:text-5xl leading-tight text-slate-900 mb-5">
               Comprehensive Capabilities, One <span className="hero-gradient-text">Implementation Partner</span>
             </h2>
@@ -583,7 +580,7 @@ function ServicesOverview() {
       {/* SECTION 4: CROSS-VERTICAL SOLUTIONS */}
       <section className="py-20 md:py-28 px-6 md:px-12 xl:px-24 bg-white border-t border-slate-200">
         <div className="max-w-[1200px] mx-auto text-center mb-16">
-          <span className="text-brand-orange font-mono font-bold tracking-widest text-[13px] uppercase block mb-3 animate-on-scroll animate-zoom-in">Combined Packages</span>
+
           <h2 className="font-sora font-black text-3xl md:text-5xl text-slate-900 max-w-[800px] mx-auto leading-tight animate-on-scroll animate-from-bottom" data-delay="100">
             When One System Needs More Than <span className="hero-gradient-text">One Capability</span>
           </h2>
@@ -668,7 +665,7 @@ function ServicesOverview() {
       {/* SECTION: POWERFUL ALONE INTEGRATIONS MAP */}
       <section className="integrations-section py-20 md:py-28 px-6 md:px-12 xl:px-24 bg-white border-t border-slate-200">
         <div className="max-w-[1200px] mx-auto text-center mb-12">
-          <span className="text-brand-orange font-mono font-bold tracking-widest text-[13px] uppercase block mb-3 animate-on-scroll animate-zoom-in">Unified Architecture</span>
+
           <h2 className="font-sora font-black text-3xl md:text-5xl text-slate-900 max-w-[800px] mx-auto leading-tight animate-on-scroll animate-from-bottom" data-delay="100">
             Powerful Alone. <span className="hero-gradient-text">Connected Together.</span>
           </h2>

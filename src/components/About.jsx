@@ -88,10 +88,7 @@ function About() {
             
             {/* Left Hero Details */}
             <div className="lg:col-span-6 flex flex-col items-start text-left space-y-8">
-              <div className="inline-flex items-center gap-3 px-4 py-2 rounded-full bg-slate-100 border border-slate-200 shadow-sm animate-on-scroll animate-from-left">
-                <span className="w-2 h-2 rounded-full bg-brand-orange animate-pulse" />
-                <span className="text-xs font-bold font-sora tracking-wide text-text-dark uppercase">Orzeh Technologies</span>
-              </div>
+
               
               <h1 className="font-sora font-black text-text-dark text-4xl sm:text-5xl lg:text-[4.5rem] tracking-tight leading-[1.05] animate-on-scroll">
                 Building the <br/> Foundation for <br/>
@@ -143,7 +140,7 @@ function About() {
             <div className="space-y-12 animate-on-scroll animate-from-right" data-delay="100">
               
               <div className="space-y-6">
-                <span className="text-[11px] font-bold tracking-widest text-brand-orange uppercase font-mono bg-brand-orange/10 px-3 py-1.5 rounded-full">Identity</span>
+
                 <h2 className="text-3xl sm:text-4xl font-bold font-sora text-slate-900 tracking-tight leading-tight">
                   A Technical Partner for the <span className="text-brand-orange">AI Era</span>
                 </h2>
@@ -156,7 +153,7 @@ function About() {
               </div>
 
               <div className="pt-8 border-t border-slate-200 space-y-6">
-                <span className="text-[11px] font-bold tracking-widest text-brand-blue uppercase font-mono bg-brand-blue/10 px-3 py-1.5 rounded-full">Mission</span>
+
                 <h2 className="text-2xl font-bold font-sora text-slate-900"><span className="text-brand-orange">Systems</span> That Actually Work</h2>
                 <p className="text-slate-600 text-[17px] leading-relaxed">
                   Opportunity without infrastructure creates risk. A chatbot without security exposes data. A database without clean pipelines misleads leaders. We build secure, intelligent systems that support real operations, not just demonstrations.
@@ -174,7 +171,7 @@ function About() {
         <div className="absolute inset-0 bg-grid-pattern opacity-[0.03] pointer-events-none" />
         <div className="max-w-[1200px] mx-auto px-6 relative z-10">
           <div className="max-w-3xl mx-auto text-center mb-20 space-y-6">
-            <span className="text-[11px] font-bold tracking-widest text-slate-500 uppercase font-mono animate-on-scroll">Our Principles</span>
+
             <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold font-sora text-slate-900 tracking-tight animate-on-scroll">
               Transformation Starts <br/> With the <span className="text-brand-orange">Foundation</span>
             </h2>
@@ -324,7 +321,7 @@ function About() {
       <section id="capabilities-section" className="py-24 md:py-32 bg-white relative">
         <div className="max-w-[1200px] mx-auto px-6 relative z-10">
           <div className="max-w-3xl mx-auto text-center mb-16 space-y-6">
-            <span className="text-[11px] font-bold tracking-widest text-brand-orange uppercase font-mono animate-on-scroll">Core Capabilities</span>
+
             <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold font-sora text-slate-900 tracking-tight animate-on-scroll">
               Secure AI. <br/> <span className="text-brand-orange">Intelligent Operations.</span>
             </h2>
@@ -416,7 +413,7 @@ function About() {
       <section className="py-24 md:py-32 bg-slate-50 relative">
         <div className="max-w-[1200px] mx-auto px-6">
           <div className="max-w-3xl mx-auto text-center mb-16 space-y-6">
-            <span className="text-[11px] font-bold tracking-widest text-slate-500 uppercase font-mono animate-on-scroll">The Orzeh Separation</span>
+
             <h2 className="text-3xl sm:text-4xl font-bold font-sora text-slate-900 tracking-tight animate-on-scroll">
               We Connect AI, Data, and <span className="text-brand-orange">Operations</span>
             </h2>
@@ -512,7 +509,7 @@ function About() {
       <section className="py-24 md:py-32 bg-white border-y border-slate-100">
         <div className="max-w-[1200px] mx-auto px-6">
           <div className="max-w-3xl mx-auto text-center mb-20 space-y-6">
-            <span className="text-[11px] font-bold tracking-widest text-slate-500 uppercase font-mono animate-on-scroll">Workflow Mindset</span>
+
             <h2 className="text-3xl sm:text-4xl font-bold font-sora text-slate-900 tracking-tight animate-on-scroll">
               Practical. Technical. <span className="text-brand-orange">Built for Production.</span>
             </h2>

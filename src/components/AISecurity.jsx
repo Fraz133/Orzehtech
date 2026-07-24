@@ -1,5 +1,11 @@
 import React, { useEffect } from 'react'
 import { MdRocketLaunch, MdPsychology, MdArchitecture, MdSecurity, MdCloudDone, MdAccountTree } from 'react-icons/md';
+import aiStartupImg from '../assets/aiStartup.webp';
+import mlEngineersImg from '../assets/mlEngineers.webp';
+import foundersCtoImg from '../assets/foundersCto.webp';
+import devOpsImg from '../assets/devOps.jpg';
+import saasImg from '../assets/saas.avif';
+import enterpriseWorkflowImg from '../assets/enterPrise Workflow.png';
 import { Swiper, SwiperSlide } from 'swiper/react';
 import { Pagination } from 'swiper/modules';
 import 'swiper/css';
@@ -206,44 +212,32 @@ function AISecurity() {
     {
       title: 'AI Startups',
       desc: 'Preparing for launch and needing to verify prompt boundaries, data flows, and secure APIs to build customer trust.',
-      iconColor: '#7c3aed',
-      iconBg: '#f5f3ff',
-      icon: <MdRocketLaunch className="w-14 h-14" />
+      image: aiStartupImg
     },
     {
       title: 'ML Engineers',
       desc: 'Building and fine-tuning models, production RAG pipelines, or vector databases, needing metrics on hallucination and security.',
-      iconColor: '#0284c7',
-      iconBg: '#f0f9ff',
-      icon: <MdPsychology className="w-14 h-14" />
+      image: mlEngineersImg
     },
     {
       title: 'Technical Founders & CTOs',
       desc: 'Seeking complete risk visibility, architecture mapping, and an actionable roadmap to protect intellectual property and customer data.',
-      iconColor: '#ea580c',
-      iconBg: '#fff7ed',
-      icon: <MdArchitecture className="w-14 h-14" />
+      image: foundersCtoImg
     },
     {
       title: 'DevOps & DevSecOps Teams',
       desc: 'Adding AI workloads into continuous integration, setting up automated vulnerability scans, and configuring system log rules in Wazuh.',
-      iconColor: '#16a34a',
-      iconBg: '#f0fdf4',
-      icon: <MdSecurity className="w-14 h-14" />
+      image: devOpsImg
     },
     {
       title: 'SaaS Companies',
       desc: 'Integrating complex LLM features into existing software interfaces without introducing OWASP Top 10 vulnerabilities for LLMs.',
-      iconColor: '#d946ef',
-      iconBg: '#fdf4ff',
-      icon: <MdCloudDone className="w-14 h-14" />
+      image: saasImg
     },
     {
       title: 'Enterprise Workflows',
       desc: 'Deploying agents and secure pipelines to automate internal operations, requiring structured data privacy and reliable grounding.',
-      iconColor: '#0f172a',
-      iconBg: '#f8fafc',
-      icon: <MdAccountTree className="w-14 h-14" />
+      image: enterpriseWorkflowImg
     }
   ]
 
@@ -673,17 +667,13 @@ function AISecurity() {
                     </p>
                   </div>
 
-                  {/* Bottom Icon Container */}
-                  <div 
-                    className="w-full rounded-2xl p-5 flex items-center justify-center h-36 mt-auto transition-all duration-300 overflow-hidden relative"
-                    style={{ backgroundColor: audience.iconBg }}
-                  >
-                    <div 
-                      className="group-hover:scale-110 group-hover:rotate-2 transition-all duration-500"
-                      style={{ color: audience.iconColor }}
-                    >
-                      {audience.icon}
-                    </div>
+                  {/* Bottom Image Container */}
+                  <div className="w-full h-40 mt-auto rounded-2xl overflow-hidden relative">
+                    <img 
+                      src={audience.image} 
+                      alt={audience.title}
+                      className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+                    />
                   </div>
                 </div>
               );
