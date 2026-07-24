@@ -155,7 +155,15 @@ function Navbar() {
                     }`}
                     onClick={() => setIsServicesDropdownOpen(!isServicesDropdownOpen)}
                   >
-                    {link.label}
+                    {(() => {
+                      if (active) {
+                        const activeItem = link.items.find(item => isActive(item.href));
+                        if (activeItem && activeItem.label !== 'All Services') {
+                          return activeItem.label;
+                        }
+                      }
+                      return link.label;
+                    })()}
                     <svg className={`w-[14px] h-[14px] transition-all duration-300 ${isServicesDropdownOpen ? 'rotate-180 text-brand-orange' : isTransparentAndDark ? 'text-white/70' : 'text-slate-400'}`} fill="none" stroke="currentColor" viewBox="0 0 24 24">
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2.5} d="M19 9l-7 7-7-7" />
                     </svg>
@@ -178,20 +186,24 @@ function Navbar() {
                           <div key={subItem.href}>
                             <a
                               href={subItem.href}
-                              className={`group flex items-center gap-3 px-4 py-[7px] transition-colors duration-200 cursor-pointer ${
+                              className={`group flex items-center gap-3 px-4 py-[7px] transition-colors duration-200 cursor-pointer border-l-[3px] ${
                                 isActive(subItem.href)
-                                  ? 'bg-slate-50'
-                                  : 'hover:bg-slate-50'
+                                  ? 'bg-brand-orange/5 border-brand-orange'
+                                  : 'border-transparent hover:bg-slate-50'
                               }`}
                               onClick={() => setIsServicesDropdownOpen(false)}
                             >
-                              <div className="w-[26px] h-[26px] rounded-[6px] flex items-center justify-center shrink-0 bg-slate-50 border border-slate-100/50 text-slate-400 transition-colors group-hover:text-slate-600">
+                              <div className={`w-[26px] h-[26px] rounded-[6px] flex items-center justify-center shrink-0 border transition-colors ${
+                                isActive(subItem.href)
+                                  ? 'bg-brand-orange/10 border-brand-orange/20 text-brand-orange'
+                                  : 'bg-slate-50 border-slate-100/50 text-slate-400 group-hover:text-slate-600'
+                              }`}>
                                 <div className="w-[13px] h-[13px] flex items-center justify-center opacity-70 transition-opacity group-hover:opacity-100 *:w-full *:h-full *:object-contain *:stroke-[1.5]">
                                   {subItem.icon}
                                 </div>
                               </div>
-                              <span className={`text-[13px] font-medium tracking-tight transition-colors ${
-                                isActive(subItem.href) ? 'text-slate-900' : 'text-slate-600 group-hover:text-slate-900'
+                              <span className={`text-[13px] tracking-tight transition-colors ${
+                                isActive(subItem.href) ? 'text-brand-orange font-bold' : 'font-medium text-slate-600 group-hover:text-slate-900'
                               }`}>
                                 {subItem.label}
                               </span>

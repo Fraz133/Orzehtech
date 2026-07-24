@@ -21,31 +21,31 @@ function DataEngineering() {
     },
     pipelines: {
       accent: 'from-brand-gold to-brand-orange',
-      iconBg: 'bg-brand-gold/10 text-cyan-600 border-brand-gold/15',
+      iconBg: 'bg-brand-orange/10 text-brand-orange border-brand-orange/15',
       hoverBorder: 'group-hover:border-brand-gold/30',
       glow: 'group-hover:shadow-[0_20px_40px_rgba(6,182,212,0.06)]'
     },
     realtime: {
       accent: 'from-emerald-500 to-teal-500',
-      iconBg: 'bg-emerald-500/10 text-emerald-600 border-emerald-500/15',
+      iconBg: 'bg-brand-orange/10 text-brand-orange border-brand-orange/15',
       hoverBorder: 'group-hover:border-emerald-500/30',
       glow: 'group-hover:shadow-[0_20px_40px_rgba(16,185,129,0.06)]'
     },
     devops: {
       accent: 'from-violet-500 to-purple-500',
-      iconBg: 'bg-violet-500/10 text-violet-600 border-violet-500/15',
+      iconBg: 'bg-brand-orange/10 text-brand-orange border-brand-orange/15',
       hoverBorder: 'group-hover:border-violet-500/30',
       glow: 'group-hover:shadow-[0_20px_40px_rgba(139,92,246,0.06)]'
     },
     devsecops: {
       accent: 'from-rose-500 to-orange-500',
-      iconBg: 'bg-rose-500/10 text-rose-600 border-rose-500/15',
+      iconBg: 'bg-brand-orange/10 text-brand-orange border-brand-orange/15',
       hoverBorder: 'group-hover:border-rose-500/30',
       glow: 'group-hover:shadow-[0_20px_40px_rgba(244,63,94,0.06)]'
     },
     multicloud: {
       accent: 'from-amber-500 to-yellow-500',
-      iconBg: 'bg-amber-500/10 text-amber-600 border-amber-500/15',
+      iconBg: 'bg-brand-orange/10 text-brand-orange border-brand-orange/15',
       hoverBorder: 'group-hover:border-amber-500/30',
       glow: 'group-hover:shadow-[0_20px_40px_rgba(245,158,11,0.06)]'
     }
@@ -526,7 +526,7 @@ function DataEngineering() {
                 <div key={key} className={`group bg-white border border-slate-200 rounded-3xl p-8 hover:-translate-y-1.5 transition-all duration-500 flex flex-col justify-between ${theme.glow} ${theme.hoverBorder} animate-on-scroll animate-zoom-in`} style={{ transitionDelay: `${idx * 80}ms` }}>
                   <div>
                     <div className="flex items-center justify-between mb-8">
-                      <div className={`w-12 h-12 rounded-xl flex items-center justify-center border transition-all duration-500 ${theme.iconBg}`}>
+                      <div className="w-12 h-12 rounded-xl flex items-center justify-center border transition-all duration-500 bg-brand-orange/10 text-brand-orange border-brand-orange/15">
                         <span className="font-sora font-bold text-sm">{service.num}</span>
                       </div>
                     </div>
