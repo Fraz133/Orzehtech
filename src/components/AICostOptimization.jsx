@@ -8,12 +8,10 @@ function AICostOptimization() {
   }, []);
 
   return (
-    <div className="bg-[#0a0a0a] text-slate-800 selection:bg-brand-orange/20 overflow-x-hidden">
+    <div className="bg-white text-slate-800 selection:bg-brand-orange/20 overflow-x-hidden">
       
       {/* 1. CINEMATIC HERO SECTION */}
-      <section className="relative min-h-[90vh] flex items-center justify-center overflow-hidden">
-        {/* Abstract Dark Background */}
-        <div className="absolute inset-0 bg-[#0a0a0a]"></div>
+      <section className="services-hero-section relative">
         <div className="absolute inset-0 opacity-[0.03]" style={{ backgroundImage: 'radial-gradient(circle, #ffffff 1px, transparent 1px)', backgroundSize: '40px 40px' }}></div>
         
         {/* Glowing Data Streams Effect */}
@@ -38,10 +36,10 @@ function AICostOptimization() {
             <span className="w-1.5 h-1.5 rounded-full bg-brand-orange animate-pulse" />
             AI Cost Optimization
           </span>
-          <h1 className="text-5xl sm:text-6xl lg:text-[72px] font-black text-white leading-[1.05] tracking-tight font-sora animate-on-scroll animate-from-bottom max-w-5xl mx-auto mb-8">
+          <h1 className="text-5xl sm:text-6xl lg:text-[72px] font-black text-slate-900 leading-[1.05] tracking-tight font-sora animate-on-scroll animate-from-bottom max-w-5xl mx-auto mb-8">
             Cut the Cost of Running <br className="hidden sm:block" /> <span className="hero-gradient-text">AI in Production</span>
           </h1>
-          <p className="text-lg sm:text-xl text-slate-400 leading-relaxed font-medium animate-on-scroll animate-from-bottom max-w-3xl mx-auto mb-12">
+          <p className="text-lg sm:text-xl text-slate-700 leading-relaxed font-medium animate-on-scroll animate-from-bottom max-w-3xl mx-auto mb-12">
             AI gets expensive fast, and most of that spend stays invisible until the invoice lands. We bring your AI running costs under control with full visibility into where the money goes, then optimize prompts, models, and routing so you get the same output for less.
           </p>
           <div className="flex flex-wrap gap-4 justify-center animate-on-scroll animate-from-bottom">

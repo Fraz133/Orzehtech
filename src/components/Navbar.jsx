@@ -87,15 +87,8 @@ function Navbar() {
   }
 
   // Determine if the current page has a dark hero section
-  const currentRoute = currentHash.split('?')[0]
-  const isDarkHero = 
-    currentRoute === '#/voice-ai' || 
-    currentRoute === '#/ai-automation' || 
-    currentRoute === '#/ai-cost-optimization' ||
-    currentRoute === '#/' || 
-    currentRoute === '' || 
-    currentRoute === '#'
-  const isTransparentAndDark = !isSticky && isDarkHero
+  // Since all hero sections are now light/orange, we no longer need dark text inversion
+  const isTransparentAndDark = false;
 
   return (
     <nav

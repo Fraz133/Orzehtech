@@ -294,6 +294,11 @@ function BookCallModal({ isOpen, onClose }) {
                 </div>
               </div>
 
+              {/* hCaptcha (Web3Forms Native Integration) */}
+              <div className="pt-2">
+                <div className="h-captcha" data-captcha="true"></div>
+              </div>
+
               {/* Submit Buttons */}
               <div className="pt-6 border-t border-border-light/60 flex items-center justify-between mt-8 select-none">
                 <span className="text-[10px] font-semibold text-text-muted/60 italic font-mono">

@@ -688,6 +688,11 @@ function BookConsultation() {
                     />
                   </div>
 
+                  {/* hCaptcha (Web3Forms Native Integration) */}
+                  <div className="pt-2">
+                    <div className="h-captcha" data-captcha="true"></div>
+                  </div>
+
                   {/* Agree checkbox + Submit button */}
                   <div className="pt-3 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
                     {/* Checkbox */}

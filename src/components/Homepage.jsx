@@ -102,18 +102,17 @@ function Homepage() {
       {/* ============================================ */}
       {/* 1. HERO SECTION - Premium Dark Hero          */}
       {/* ============================================ */}
-      <section className="hero-section relative min-h-[90vh] flex items-center overflow-hidden py-20 lg:py-32" style={{ background: '#0a0f1d' }}>
+      <section className="hero-section relative min-h-[90vh] flex items-center overflow-hidden py-20 lg:py-32">
         <HeroRibbonAnimation />
 
-        {/* Subtle dot grid overlay */}
-        <div className="absolute inset-0 bg-[radial-gradient(rgba(255,255,255,0.03)_1px,transparent_1px)] [background-size:24px_24px] pointer-events-none z-1 opacity-70" />
+
 
         <div className="container relative z-10">
           <div className="max-w-[850px] mx-auto text-center flex flex-col items-center">
             
 
             {/* Title */}
-            <h1 className="text-4xl sm:text-5xl lg:text-7xl font-extrabold text-white leading-[1.1] mb-6 font-sora tracking-tight animate-on-scroll" data-delay="100">
+            <h1 className="text-4xl sm:text-5xl lg:text-7xl font-extrabold text-slate-900 leading-[1.1] mb-6 font-sora tracking-tight animate-on-scroll" data-delay="100">
               Turn AI, ERP, and Automation <br />
               <span className="bg-gradient-to-r from-brand-orange via-amber-400 to-brand-gold bg-clip-text text-transparent">
                 Into Real ROI
@@ -121,7 +120,7 @@ function Homepage() {
             </h1>
 
             {/* Subtitle */}
-            <p className="text-slate-300 text-base sm:text-lg lg:text-xl leading-relaxed max-w-[700px] mb-10 font-medium opacity-90 animate-on-scroll" data-delay="200">
+            <p className="text-slate-700 text-base sm:text-lg lg:text-xl leading-relaxed max-w-[700px] mb-10 font-medium opacity-90 animate-on-scroll" data-delay="200">
               We build the secure, connected foundation your business runs on—ERP, clean data, and real security—then put AI and automation to work on top of it. One team, one system, and a return you can measure.
             </p>
 
@@ -133,7 +132,7 @@ function Homepage() {
                   <polyline points="9 18 15 12 9 6" />
                 </svg>
               </a>
-              <a href="#outcomes" onClick={(e) => handleSmoothScroll(e, 'outcomes')} className="px-6 py-4 border border-slate-700 hover:border-brand-orange bg-slate-900/60 hover:bg-slate-950 text-slate-200 hover:text-white font-semibold rounded-xl transition-all duration-300">
+              <a href="#outcomes" onClick={(e) => handleSmoothScroll(e, 'outcomes')} className="px-6 py-4 border border-slate-700 hover:border-brand-orange bg-white hover:bg-slate-50 text-slate-700 hover:text-slate-900 font-semibold rounded-xl transition-all duration-300 shadow-md">
                 See How It Works
               </a>
             </div>
@@ -146,8 +145,8 @@ function Homepage() {
                 <img className="w-9 h-9 rounded-full border-2 border-slate-900 object-cover" src="https://images.unsplash.com/photo-1492562080023-ab3db95bfbce?auto=format&fit=crop&w=80&h=80&q=80" alt="Client 3" />
               </div>
               <div className="hero-trust-text ml-3 text-left">
-                <span className="block text-xs font-bold text-slate-300">Secure, Production-Grade Digital Architectures</span>
-                <span className="text-[11px] text-slate-400">Trusted by SMEs and Enterprise operations alike</span>
+                <span className="block text-xs font-bold text-slate-700">Secure, Production-Grade Digital Architectures</span>
+                <span className="text-[11px] text-slate-500">Trusted by SMEs and Enterprise operations alike</span>
               </div>
             </div>
 

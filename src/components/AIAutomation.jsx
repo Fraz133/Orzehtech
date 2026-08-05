@@ -12,7 +12,7 @@ function AIAutomation() {
     <div className="bg-white text-slate-800 selection:bg-brand-orange/20 overflow-x-hidden">
       
       {/* HERO SECTION */}
-      <section className="relative overflow-hidden bg-black min-h-[90vh] flex items-center border-b border-white/10">
+      <section className="services-hero-section relative">
         
         <style dangerouslySetInnerHTML={{__html: `
           @keyframes circuit-pan {
@@ -55,11 +55,11 @@ function AIAutomation() {
 
         <div className="max-w-[1000px] mx-auto px-6 relative z-10 w-full pt-40 pb-20 text-center flex flex-col items-center justify-center">
             
-          <h1 className="text-6xl sm:text-7xl lg:text-[80px] font-black text-white leading-[1.05] tracking-tight font-sora mb-8 animate-on-scroll animate-from-bottom">
+          <h1 className="text-6xl sm:text-7xl lg:text-[80px] font-black text-slate-900 leading-[1.05] tracking-tight font-sora mb-8 animate-on-scroll animate-from-bottom">
             <span className="text-brand-orange">AI</span> - WORKFLOW<br/>
             AUTOMATION
           </h1>
-          <p className="text-lg sm:text-[20px] text-slate-300 leading-relaxed font-medium max-w-2xl mx-auto mb-10 animate-on-scroll animate-from-bottom" style={{ transitionDelay: '100ms' }}>
+          <p className="text-lg sm:text-[20px] text-slate-700 leading-relaxed font-medium max-w-2xl mx-auto mb-10 animate-on-scroll animate-from-bottom" style={{ transitionDelay: '100ms' }}>
             Automate the repetitive work that's slowing your team down. We connect your systems, process documents, and build agents so your team can focus on output.
           </p>
           <div className="flex flex-wrap gap-4 justify-center animate-on-scroll animate-zoom-in" style={{ transitionDelay: '200ms' }}>

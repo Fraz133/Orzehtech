@@ -11,7 +11,7 @@ function VoiceAI() {
   return (
     <div className="bg-white text-slate-800 selection:bg-brand-orange/20 overflow-x-hidden">
       {/* HERO SECTION */}
-      <section className="relative overflow-hidden bg-black min-h-[90vh] flex items-center border-b border-white/10">
+      <section className="services-hero-section relative">
         
         <style dangerouslySetInnerHTML={{__html: `
           @keyframes wave-pan {
@@ -39,16 +39,16 @@ function VoiceAI() {
           </svg>
         </div>
 
-        <div className="max-w-[1200px] mx-auto px-6 relative z-10 w-full pt-32 pb-12">
+        <div className="max-w-[1200px] mx-auto px-6 relative z-10 w-full pt-20 pb-12">
           <div className="grid lg:grid-cols-[1fr_auto] gap-12 items-center">
             
             {/* Left Side: Typography */}
             <div className="text-left animate-on-scroll animate-from-left z-20">
-              <h1 className="text-6xl sm:text-7xl lg:text-[80px] font-black text-white leading-[1.05] tracking-tight font-sora mb-8">
+              <h1 className="text-6xl sm:text-7xl lg:text-[80px] font-black text-slate-900 leading-[1.05] tracking-tight font-sora mb-8">
                 <span className="text-brand-orange">AI</span> - VOICE<br/>
                 AGENTS
               </h1>
-              <p className="text-lg sm:text-[19px] text-slate-300 leading-relaxed font-medium max-w-xl mb-10">
+              <p className="text-lg sm:text-[19px] text-slate-700 leading-relaxed font-medium max-w-xl mb-10">
                 Orzeh builds voice agents that pick up the phone, make outbound calls, book appointments, and answer customers, in a voice that actually sounds human. 
               </p>
               <div className="flex flex-wrap gap-4">
@@ -63,8 +63,7 @@ function VoiceAI() {
 
             {/* Right Side: Robot Image */}
             <div className="relative flex items-center justify-center animate-on-scroll animate-zoom-in lg:-ml-20">
-              <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[300px] h-[300px] bg-brand-orange/20 rounded-full blur-[100px] pointer-events-none"></div>
-              <img src="/images/voice_ai_robot.png" alt="Voice AI Robot" className="w-full max-w-[450px] lg:max-w-[550px] object-contain relative z-10 mix-blend-screen" />
+              <img src="/images/voice_ai_robot.png" alt="Voice AI Robot" className="w-full max-w-[450px] lg:max-w-[550px] object-contain relative z-10" />
             </div>
 
           </div>
