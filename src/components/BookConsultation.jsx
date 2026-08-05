@@ -1,8 +1,10 @@
 import React, { useState, useRef, useEffect } from 'react';
+import HCaptcha from '@hcaptcha/react-hcaptcha';
 
 function BookConsultation() {
   const formRef = useRef(null);
   
+  const [captchaToken, setCaptchaToken] = useState('');
   const [formData, setFormData] = useState({
     fullName: '',
     email: '',
@@ -68,6 +70,7 @@ function BookConsultation() {
           access_key: '6b2d3e0b-3986-4dc3-94e7-c1e5c77621d9',
           subject: 'New Consultation Request - Orzeh Technologies',
           from_name: 'Orzeh Landing Pages',
+          'h-captcha-response': captchaToken,
           ...formData
         })
       });
@@ -690,7 +693,11 @@ function BookConsultation() {
 
                   {/* hCaptcha (Web3Forms Native Integration) */}
                   <div className="pt-2">
-                    <div className="h-captcha" data-captcha="true"></div>
+                    <HCaptcha
+                      sitekey="50b2fe65-b00b-4b9e-ad62-3ba471098be2"
+                      onVerify={(token) => setCaptchaToken(token)}
+                      reCaptchaCompat={false}
+                    />
                   </div>
 
                   {/* Agree checkbox + Submit button */}

@@ -1,6 +1,8 @@
 import React, { useState } from 'react'
+import HCaptcha from '@hcaptcha/react-hcaptcha';
 
 function BookCallModal({ isOpen, onClose }) {
+  const [captchaToken, setCaptchaToken] = useState('');
   const [formData, setFormData] = useState({
     fullName: '',
     email: '',
@@ -59,6 +61,7 @@ function BookCallModal({ isOpen, onClose }) {
           access_key: '6b2d3e0b-3986-4dc3-94e7-c1e5c77621d9',
           subject: 'New Booking Consultation - Orzeh Technologies',
           from_name: 'Orzeh Landing Pages',
+          'h-captcha-response': captchaToken,
           ...formData
         })
       });
@@ -296,7 +299,11 @@ function BookCallModal({ isOpen, onClose }) {
 
               {/* hCaptcha (Web3Forms Native Integration) */}
               <div className="pt-2">
-                <div className="h-captcha" data-captcha="true"></div>
+                <HCaptcha
+                  sitekey="50b2fe65-b00b-4b9e-ad62-3ba471098be2"
+                  onVerify={(token) => setCaptchaToken(token)}
+                  reCaptchaCompat={false}
+                />
               </div>
 
               {/* Submit Buttons */}
