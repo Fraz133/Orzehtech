@@ -50,17 +50,14 @@ function BookCallModal({ isOpen, onClose }) {
     setIsSubmitting(true)
     
     try {
-      // Web3Forms Integration Endpoint
-      const response = await fetch('https://api.web3forms.com/submit', {
+      // Odoo CRM Integration Endpoint via Netlify Function
+      const response = await fetch('/.netlify/functions/submit-form', {
         method: 'POST',
         headers: {
           'Accept': 'application/json',
           'Content-Type': 'application/json'
         },
         body: JSON.stringify({
-          access_key: '6b2d3e0b-3986-4dc3-94e7-c1e5c77621d9',
-          subject: 'New Booking Consultation - Orzeh Technologies',
-          from_name: 'Orzeh Landing Pages',
           'h-captcha-response': captchaToken,
           ...formData
         })

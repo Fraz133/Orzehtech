@@ -1,0 +1,110 @@
+export const handler = async (event, context) => {
+  // Only allow POST requests
+  if (event.httpMethod !== "POST") {
+    return { statusCode: 405, body: "Method Not Allowed" };
+  }
+
+  try {
+    const data = JSON.parse(event.body);
+    
+    // Read Odoo credentials from Netlify Environment Variables
+    const url = (process.env.ODOO_URL || "").replace(/\/$/, "");
+    const db = process.env.ODOO_DB;
+    const username = process.env.ODOO_USERNAME;
+    const password = process.env.ODOO_API_KEY;
+
+    if (!url || !db || !username || !password) {
+      console.error("Missing Odoo configuration in environment variables");
+      return { 
+        statusCode: 500, 
+        body: JSON.stringify({ error: "Server configuration error." }) 
+      };
+    }
+
+    // 1. Authenticate with Odoo via JSON-RPC
+    const authRes = await fetch(`${url}/jsonrpc`, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({
+        jsonrpc: "2.0",
+        method: "call",
+        params: {
+          service: "common",
+          method: "authenticate",
+          args: [db, username, password, {}],
+        },
+        id: Math.floor(Math.random() * 1000000),
+      }),
+    });
+
+    const authData = await authRes.json();
+    const uid = authData.result;
+
+    if (!uid) {
+      console.error("Odoo authentication failed. Check credentials.");
+      return { 
+        statusCode: 401, 
+        body: JSON.stringify({ error: "CRM Authentication failed." }) 
+      };
+    }
+
+    // 2. Format the lead data
+    const leadName = `${data.helpArea || "Consultation Request"} - ${data.companyName || "Unknown"}`;
+    
+    const descriptionLines = [];
+    if (data.companySize) descriptionLines.push(`Company Size: ${data.companySize}`);
+    if (data.currentChallenge) descriptionLines.push(`Challenge: ${data.currentChallenge}`);
+    if (data.preferredTimeline) descriptionLines.push(`Timeline: ${data.preferredTimeline}`);
+    if (data.description) descriptionLines.push(`\nDescription:\n${data.description}`);
+    
+    const description = descriptionLines.join("\n");
+
+    const leadData = {
+      name: leadName,
+      contact_name: data.fullName || "",
+      email_from: data.email || "",
+      partner_name: data.companyName || "",
+      function: data.role || "",
+      description: description,
+      type: "lead",
+    };
+
+    // 3. Create the lead in Odoo
+    const createRes = await fetch(`${url}/jsonrpc`, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({
+        jsonrpc: "2.0",
+        method: "call",
+        params: {
+          service: "object",
+          method: "execute_kw",
+          args: [db, uid, password, "crm.lead", "create", [leadData]],
+        },
+        id: Math.floor(Math.random() * 1000000),
+      }),
+    });
+
+    const createData = await createRes.json();
+
+    if (createData.error) {
+      console.error("Odoo error:", createData.error);
+      return { 
+        statusCode: 500, 
+        body: JSON.stringify({ error: "Failed to create lead in CRM." }) 
+      };
+    }
+
+    return {
+      statusCode: 200,
+      body: JSON.stringify({ success: true, lead_id: createData.result }),
+    };
+
+  } catch (error) {
+    console.error("Function error:", error);
+    return {
+      statusCode: 500,
+      body: JSON.stringify({ error: "Internal Server Error" }),
+    };
+  }
+};
