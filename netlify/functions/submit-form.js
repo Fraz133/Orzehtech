@@ -67,7 +67,7 @@ export const handler = async (event, context) => {
       partner_name: data.companyName || "",
       function: data.role || "",
       description: description,
-      type: "lead",
+      type: "opportunity",
     };
 
     // 3. Create the lead in Odoo
