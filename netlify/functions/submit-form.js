@@ -5,7 +5,8 @@ export const handler = async (event, context) => {
   }
 
   try {
-    const data = JSON.parse(event.body);
+    const rawBody = event.isBase64Encoded ? Buffer.from(event.body, 'base64').toString('utf8') : event.body;
+    const data = JSON.parse(rawBody);
     
     // Read Odoo credentials from Netlify Environment Variables
     const url = (process.env.ODOO_URL || "").replace(/\/$/, "");
@@ -104,7 +105,7 @@ export const handler = async (event, context) => {
     console.error("Function error:", error);
     return {
       statusCode: 500,
-      body: JSON.stringify({ error: "Internal Server Error" }),
+      body: JSON.stringify({ error: error.message || "Internal Server Error" }),
     };
   }
 };
