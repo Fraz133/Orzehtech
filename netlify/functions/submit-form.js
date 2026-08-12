@@ -60,6 +60,43 @@ export const handler = async (event, context) => {
     
     const description = descriptionLines.join("\n");
 
+    // 2.5 Find or Create "Website" tag
+    const tagSearchRes = await fetch(`${url}/jsonrpc`, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({
+        jsonrpc: "2.0",
+        method: "call",
+        params: {
+          service: "object",
+          method: "execute_kw",
+          args: [db, uid, password, "crm.tag", "search", [[["name", "=", "Website"]]]],
+        },
+        id: Math.floor(Math.random() * 1000000),
+      }),
+    });
+    const tagSearchData = await tagSearchRes.json();
+    let tagId = tagSearchData.result && tagSearchData.result.length > 0 ? tagSearchData.result[0] : null;
+
+    if (!tagId && !tagSearchData.error) {
+      const tagCreateRes = await fetch(`${url}/jsonrpc`, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          jsonrpc: "2.0",
+          method: "call",
+          params: {
+            service: "object",
+            method: "execute_kw",
+            args: [db, uid, password, "crm.tag", "create", [{ name: "Website" }]],
+          },
+          id: Math.floor(Math.random() * 1000000),
+        }),
+      });
+      const tagCreateData = await tagCreateRes.json();
+      tagId = tagCreateData.result;
+    }
+
     const leadData = {
       name: leadName,
       contact_name: data.fullName || "",
@@ -68,6 +105,7 @@ export const handler = async (event, context) => {
       function: data.role || "",
       description: description,
       type: "opportunity",
+      tag_ids: tagId ? [[6, 0, [tagId]]] : [],
     };
 
     // 3. Create the lead in Odoo
